@@ -1,0 +1,197 @@
+h1,
+h2,
+h3,
+h4,
+h5 {
+    color: seashell;
+    opacity: 0.9;
+    font-family: Helvetica;
+}
+
+h2 {
+    font-size: 2.4em;
+}
+
+h4 {
+    font-size: 1.4em;
+}
+
+h5 {
+    font-size: 1.2em;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color: black;
+    align-items: center;
+}
+
+/* Mission Page Styles */
+.mission-body {
+    width: 100%;
+    padding-left: 40px;
+    padding-right: 40px;
+    box-sizing: border-box;
+}
+.mission-body img {
+    height: 700px;
+    width: 100%;
+}
+
+.mission-banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 295px;
+    right: 5px;
+    background-color: black;
+    height: 110px;
+    width: 100%;
+    margin-left: 0;
+    box-sizing: border-box;
+}
+
+.mission-banner h2 {
+    margin-bottom: 0;
+    margin-top: 20px;
+}
+
+.mission-banner h4 {
+    margin-top: 10px;
+}
+
+/* Tea of the Month Styles */
+.totm-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.totm-text h2 {
+    margin-bottom: 0px;
+}
+
+.totm-photos {
+    display: flex;
+    flex-direction: column;
+}
+
+.totm-photos img {
+    height: 200px;
+    width: 300px;
+}
+
+.row-2 {
+    display: flex;
+    justify-content: center;
+}
+
+.row-1 {
+    display: flex;
+}
+
+.totm-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px 50px 0 0;
+}
+
+.totm-card h4 {
+    margin-top: 10px;
+}
+
+.end {
+    margin-right: 0;
+}
+
+/* Locations Styles*/
+.locations-body {
+    width: 100%;
+    padding-left: 40px;
+    padding-right: 40px;
+    box-sizing: border-box;
+    margin-bottom: 0;
+}
+
+.locations-body img {
+    height: 500px;
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.location-card {
+    display: flex;
+    flex-direction: column;
+    height: 300px;
+    width: 300px;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    margin: auto 20px;
+}
+
+.location-card h3 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.location-card h4 {
+    margin-top: 0;
+    font-weight: 300;
+}
+
+.locations {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 1460px;
+    left: 160px;
+}
+
+.locations h2 {
+    font-weight: 750;
+    margin-bottom: 15px;
+}
+
+.locations-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*Contact Styles */
+.contact-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 200px;
+    margin-top: 0;
+}
+
+.contact-body h2 {
+    margin-bottom: 20px;
+    margin-top: 0;
+}
+
+.contact-body h5 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Footer Styles */
+footer {
+    text-align: left;
+    width: 100%;
+    margin-top: 0;
+}
+
+footer h5 {
+    box-sizing: border-box;
+    margin-left: 20px;
+}
