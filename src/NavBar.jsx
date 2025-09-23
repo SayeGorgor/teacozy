@@ -5,7 +5,7 @@ const NavBar = () => {
 
     return(
         <div className='nav-body'>
-            <img className='logo' src='src/photos/logo.png' />
+            <img className='logo' src='https://sayegorgor.github.io/teacozy/photos/logo.png' />
             <ul className='nav-links'>
                 <li>
                     <a href='#'>Mission</a>
