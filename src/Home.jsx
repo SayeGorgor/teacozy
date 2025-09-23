@@ -46,7 +46,7 @@ const Home = () => {
                 </div>
             </div>
             <div className='locations-body'>
-                <img src='https://sayegorgor.github.io/photos/teacozy/locations-background.jpg' />
+                <img src='https://sayegorgor.github.io/teacozy/photos/locations-background.jpg' />
                 <div className = 'locations'>
                     <h2>Locations</h2>
                     <div className='locations-list'>
