@@ -5,7 +5,7 @@ const Home = () => {
     return(
         <div className='container'>
             <div className='mission-body'>
-                <img src='https://sayegorgor.github.io/photos/background.jpg' />
+                <img src='https://sayegorgor.github.io/teacozy/photos/background.jpg' />
                 <div className='mission-banner'>
                     <h2>Our Mission</h2>
                     <h4>Handpicked, Artisanally Curated, Free Range, Sustainable
@@ -21,32 +21,32 @@ const Home = () => {
                 <div className='totm-photos'>
                     <div className='row-1'>
                         <div className='totm-card'>
-                            <img src='https://sayegorgor.github.io/photos/berryblitz.jpg' />
+                            <img src='https://sayegorgor.github.io/teacozy/photos/berryblitz.jpg' />
                             <h4>Fall Berry Blitz Tea</h4>
                         </div>
                         <div className='totm-card'>
-                            <img src='https://sayegorgor.github.io/photos/spiced-rum.jpg' />
+                            <img src='https://sayegorgor.github.io/teacozy/photos/spiced-rum.jpg' />
                             <h4>Spiced Rum Tea</h4>
                         </div>
                         <div className='totm-card end'>
-                            <img src='https://sayegorgor.github.io/photos/donut.jpg' />
+                            <img src='https://sayegorgor.github.io/teacozy/photos/donut.jpg' />
                             <h4>Seasonal Donuts</h4>
                         </div>
                     </div>
                     <div className='row-2'>
                         <div className='totm-card'>
-                            <img src='https://sayegorgor.github.io/photos/myrtle-ave.jpg' />
+                            <img src='https://sayegorgor.github.io/teacozy/photos/myrtle-ave.jpg' />
                             <h4>Myrtle Ave Tea</h4>
                         </div>
                         <div className='totm-card end'>
-                            <img src='https://sayegorgor.github.io/photos/bedford-bizarre.jpg' />
+                            <img src='https://sayegorgor.github.io/teacozy/photos/bedford-bizarre.jpg' />
                             <h4>Bedford Bizarre Tea</h4>
                         </div>
                     </div>
                 </div>
             </div>
             <div className='locations-body'>
-                <img src='https://sayegorgor.github.io/photos/locations-background.jpg' />
+                <img src='https://sayegorgor.github.io/photos/teacozy/locations-background.jpg' />
                 <div className = 'locations'>
                     <h2>Locations</h2>
                     <div className='locations-list'>
